@@ -1,0 +1,436 @@
+[
+    {
+        "nombre": "BALANZA (Masa)",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "carga",
+                "load",
+                "valor de masa",
+                "peso patr\u00f3n",
+                "nominal"
+            ],
+            "lectura": [
+                "Carga de prueba"
+            ],
+            "error": [
+                "error",
+                "error de indicaci\u00f3n",
+                "desviaci\u00f3n"
+            ],
+            "tolerancia": [
+                "E.M.P."
+            ],
+            "incertidumbre": [
+                "Incertidumbre",
+                "U",
+                "uncertainty"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia",
+            "error"
+        ]
+    },
+    {
+        "nombre": "MEDIOS ISOTERMOS (Agitadores)",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "Valor de Prueba",
+                "Valor programado",
+                "Tolerancia"
+            ],
+            "lectura": [
+                "Valor de Prueba"
+            ],
+            "error": [],
+            "tolerancia": [
+                "Tolerancia"
+            ],
+            "incertidumbre": [
+                "Incertidumbre"
+            ],
+            "max": [
+                "m\u00e1ximo",
+                "max",
+                "m\u00e1x"
+            ],
+            "min": [
+                "m\u00ednimo",
+                "min",
+                "m\u00edn"
+            ]
+        },
+        "obligatorias": [
+            "referencia"
+        ]
+    },
+    {
+        "nombre": "Buretas",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "Test Value",
+                "Measured Volume",
+                "Measurement Error (e)",
+                "Uncertainty (U)",
+                "Temperature",
+                "M.P.E."
+            ],
+            "lectura": [
+                "Valor de Prueba"
+            ],
+            "error": [
+                "Error de Medici\u00f3n (e)"
+            ],
+            "tolerancia": [
+                "E.M.P"
+            ],
+            "incertidumbre": [
+                "Incertidumbre"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia",
+            "error"
+        ]
+    },
+    {
+        "nombre": "Agitador Rotativo, Camara de Frio",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "Valor \u00cdtem",
+                "Lectura Patr\u00f3n",
+                "Error de Medici\u00f3n",
+                "Incertidumbre"
+            ],
+            "lectura": [
+                "Valor de Prueba"
+            ],
+            "error": [
+                "Error de Medici\u00f3n"
+            ],
+            "tolerancia": [
+                "E.M.P"
+            ],
+            "incertidumbre": [
+                "Incertidumbre (U)"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia",
+            "error"
+        ]
+    },
+    {
+        "nombre": "Fiola",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "Valor Nominal",
+                "Volumen Contenido",
+                "Correcci\u00f3n",
+                "Tolerancia (**)",
+                "Incertidumbre"
+            ],
+            "lectura": [
+                "Valor Nominal",
+                "Valor de Prueba",
+                "Test Value"
+            ],
+            "error": [
+                "Correcci\u00f3n"
+            ],
+            "tolerancia": [
+                "Tolerancia"
+            ],
+            "incertidumbre": [
+                "Incertidumbre"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia",
+            "error"
+        ]
+    },
+    {
+        "nombre": "Medidor de Oxigeno",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "Valor MRC",
+                "Equipo",
+                "Error Incertidumbre"
+            ],
+            "lectura": [
+                "Valor MRC"
+            ],
+            "error": [
+                "Equipo"
+            ],
+            "tolerancia": [],
+            "incertidumbre": [
+                "Incertidumbre"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia",
+            "error"
+        ]
+    },
+    {
+        "nombre": "Carga Creciente         Carga Decreciente",
+        "usar_consecutivo": false,
+        "columnas": {
+            "referencia": [
+                "Carga Creciente         Carga Decreciente"
+            ],
+            "lectura": [],
+            "error": [],
+            "tolerancia": [],
+            "max": [],
+            "min": [],
+            "unidad": [
+                "Unidad",
+                "Unit"
+            ],
+            "sensores": [
+                "Sensor",
+                "Sonda"
+            ]
+        },
+        "obligatorias": [
+            "referencia"
+        ]
+    },
+    {
+        "nombre": "TERMOREACTOR / ESTUFA",
+        "usar_consecutivo": false,
+        "columnas": {
+            "referencia": [
+                "Locaci\u00f3n",
+                "Location"
+            ],
+            "lectura": [
+                "Valor de Prueba",
+                "Test Value"
+            ],
+            "error": [],
+            "tolerancia": [
+            ],
+            "incertidumbre": [
+                "Incertidumbre"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia"
+        ]
+    },
+    {
+        "nombre": "ELICROM - AGITADOR / MEDIO ISOTERMO",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "Valor de Prueba",
+                "Test Value"
+            ],
+            "lectura": [
+                "prueba"
+            ],
+            "error": [],
+            "tolerancia": [
+                "Tolerancia"
+            ],
+            "incertidumbre": [
+                "Incertidumbre"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia"
+        ]
+    },
+    {
+        "nombre": "MASAS - DEBUG & CONSECUTIVO",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "Valor de Masa Convencional",
+                "Conventional Mass Value",
+                "Mass Value"
+            ],
+            "lectura": [],
+            "error": [],
+            "tolerancia": [
+                "emp"
+            ],
+            "incertidumbre": [
+                "Incertidumbre"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia"
+        ]
+    },
+    {
+        "nombre": "ELICROM - AGITADOR (Respaldo)",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "Valor de Prueba",
+                "Test Value",
+                "Valor nominal"
+            ],
+            "lectura": [
+                "media",
+                "indicador",
+                "Mean temperature",
+                "reading"
+            ],
+            "error": [],
+            "tolerancia": [
+                "Tolerancia"
+            ],
+            "incertidumbre": [
+                "Incertidumbre"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia"
+        ]
+    },
+    {
+        "nombre": "ALAB - TERMOHIGROMETRO (Datalogger)",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "Indicada"
+            ],
+            "lectura": [
+                "Convencionalmente"
+            ],
+            "error": [
+                "Correcci\u00f3n",
+                "Correccion"
+            ],
+            "tolerancia": [
+            ],
+            "incertidumbre": [
+                "Incertidumbre"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia",
+            "error"
+        ]
+    },
+    {
+        "nombre": "CONDUCTIMETRO",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "Indicac. del IBC",
+                "Valor de referencia",
+                "Error de indicaci\u00f3n",
+                "Incertidumbre"
+            ],
+            "lectura": [
+                "Indicac. del IBC"
+            ],
+            "error": [],
+            "tolerancia": [
+            ],
+            "incertidumbre": [
+                "Incertidumbre",
+                "U",
+                "uncertainty"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia"
+        ]
+    },
+    {
+        "nombre": "ALAB",
+        "usar_consecutivo": false,
+        "columnas": {
+            "referencia": [
+                "Temperatura",
+                "Correcci\u00f3n",
+                "Incertidumbre"
+            ],
+            "lectura": [
+                "Temperatura"
+            ],
+            "error": [
+                "Correcci\u00f3n"
+            ],
+            "tolerancia": [],
+            "incertidumbre": [
+                "Incertidumbre"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia",
+            "error"
+        ]
+    },
+    {
+        "nombre": "ELICROM - BALANZA",
+        "usar_consecutivo": true,
+        "columnas": {
+            "referencia": [
+                "Carga L",
+                "Carga",
+                "Carga Decreciente"
+            ],
+            "lectura": [
+                "Carga Creciente",
+                "Indicación",
+                "I g"
+            ],
+            "error": [
+                "E mg",
+                "Error"
+            ],
+            "tolerancia": [
+                "EMP",
+                "E.M.P"
+            ],
+            "incertidumbre": [
+                "Incertidumbre"
+            ],
+            "max": [],
+            "min": []
+        },
+        "obligatorias": [
+            "referencia",
+            "error"
+        ]
+    }
+]
